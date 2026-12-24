@@ -101,4 +101,4 @@ Keyboard and text use DOS `INT 21h`. Clearing the screen uses BIOS `INT 10h`.
 
 ## About
 
-Final project for Computer Organization & Assembly Language (COAL) at Shaheed Zulfikar Ali Bhutto Institute of Science & Technology (SZABIST), submitted to Sir Muhammad Ishfaq in December 2026.
+Final project for Computer Organization & Assembly Language (COAL) at Shaheed Zulfikar Ali Bhutto Institute of Science & Technology (SZABIST).
